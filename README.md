@@ -40,6 +40,7 @@ If you’re interested in learning about me, here is my <a href="https://logic-h
   <p>Our goal is to create a system that feels less like static 
     <br>data and more like a dynamic workspace,  deeply woven 
     <br>into the GitHub workflow for cross-repo task management. </p>
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&amp;logoColor=white">
   <img alt="GitHub Copilot" src="https://img.shields.io/badge/GitHub%20Copilot-000?logo=githubcopilot&amp;logoColor=fff">
   <img alt="github actions" src="https://img.shields.io/badge/-Github_Actions-2088FF?style=flat-square&amp;logo=github-actions&amp;logoColor=white">
   <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&amp;logo=typescript&amp;logoColor=white">
@@ -50,6 +51,7 @@ If you’re interested in learning about me, here is my <a href="https://logic-h
 </div>
 
 --- 
+
 [![anomaly-detection](https://github.com/Logic-HQ/logic-hq.github.io/blob/main/public/static/img/stream-processing.png)](https://logic-hq.github.io/statistical-process-control-and-anomaly-detection.html?vscode-livepreview=true)
 
 <div align="right">
@@ -59,11 +61,10 @@ If you’re interested in learning about me, here is my <a href="https://logic-h
  <br>It allows to solve complex streaming edge cases.
   </p>
  
-
-  <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white">
   <img alt="Pytest" src="https://img.shields.io/badge/Pytest-fff?logo=pytest&amp;logoColor=000">
   <img alt="ETL" src="https://custom-icon-badges.demolab.com/badge/ETL-9370DB?logo=etl-logo&amp;logoColor=fff">
   <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&amp;logoColor=fff">
+  <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white">
   <img alt="Apache Airflow" src="https://img.shields.io/badge/Apache%20Airflow-017CEE?logo=apacheairflow&amp;logoColor=fff">
   <img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&amp;logoColor=white">
   <img alt="Grafana" src="https://img.shields.io/badge/Grafana-F46800?logo=grafana&amp;logoColor=white">
@@ -74,59 +75,42 @@ If you’re interested in learning about me, here is my <a href="https://logic-h
 <details>
 <summary>example preview</summary>
 
-![streaming-windows](https://github.com/Logic-HQ/sentinel-stream-spc/blob/main/docs/img/streaming-windows.gif)
+[![streaming-windows](https://github.com/Logic-HQ/sentinel-stream-spc/blob/main/docs/img/streaming-windows.gif)](https://logic-hq.github.io/statistical-process-control-and-anomaly-detection#ls)
 
 
 </details>
 </div>
 
-<table style="width: 100%; border-collapse: collapse; border: 0 !important; border-style: hidden !important; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
-  <tbody>
-    <!-- Row 1 (Odd) -->
-    <tr>
-      <td style="width: 66%; padding: 12px; border: 0 !important;">
-        <h3>Squeeze the maximum out of the GPU.</h3>
-        <p>Increase performance through hardware-aware inference CUDA Kernel Optimization for LLM Attention and GEMM R&D Project Structure Overview</p>
-      </td>
-      <td style="width: 34%; padding: 12px; border: none;">
-        <a href="https://logic-hq.github.io/en/ai-llm-ops/squeeze-out-gpu's-performance">
-        Didactic octo memory</a>
-      </td>
-    </tr>
-    <!-- Row 2 (Even) -->
-    <tr style="background-color: rgba(132, 149, 155, 0.1);">
-        <td style="width: 66%; padding: 12px; border: 0 !important;">
-        <h3>SAP Erweiterungshub CPI-Adapter Lieferant (Sandkasten)</h3>
-        <p style="color: rgb(133, 133, 133); font-size: .8rem;">Dashboard zur Optimierung des Warenbestands (Migration vom Legacy- zum Cloud-Umfeld)</p>
-      </td>
-      <td style="width: 34%; padding: 12px; border: 0 !important;">
-        <a href="https://github.com/ValentinaTech/SAP-Extensibility-Hub-CPI-Adapter-Supplier/pull/3">
-        SAP Extensibility Hub CPI Adapter</a>
-      </td>
-    </tr>
-    <!-- Row 3 (Odd) -->
-    <tr>
-      <td style="width: 66%; padding: 12px; border: none;">
-        <h3>Kafka challenges</h3>
-        <p>Apache Kafka challenges & their solutions</p>
-      </td>
-      <td style="width: 34%; padding: 12px; border: none;">
-        <a href="https://github.com/Logic-HQ/kafka-challenges-and-solutions/wiki/Welcome-to-the-Kafka-challenges-&-their-solutions">
-        Kafka challenges</a>
-      </td>
-    </tr>
-    <!-- Row 4 (Even) -->
-    <tr style="background-color: rgba(132, 149, 155, 0.1);">
-      <td style="width: 66%; padding: 12px; border: none;">
-       <h3>Crash Recovery</h3>
-        <p><b>Write-Ahead Log Crash Recovery, Durability and Atomicity Overview</b></p>
-      </td>
-      <td style="width: 34%; padding: 12px; border: none;">
-        <a href="https://github.com/Logic-HQ/write-ahead-logging/wiki/Write%E2%80%90Ahead-Logging">
-        Write‐Ahead Logging</a>
-      </td>
-    </tr>
-  </tbody>
+<br>
+
+-----
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h2>💎 Squeeze the maximum out of the GPU.</h2>
+      <p>Increase performance through hardware-aware inference CUDA Kernel Optimization for LLM Attention and GEMM R&D Project Structure Overview.</p>
+      <a href="https://logic-hq.github.io/en/ai-llm-ops/squeeze-out-gpu's-performance">
+        <img src="https://img.shields.io/badge/OPEN_PROJECT-059669?style=for-the-badge&logo=github-actions&logoColor=white" alt="Open sandbox" />
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <h2>💎 SAP Extensibility <br> Hub CPI Adapter</h2>
+      <p> SAP Erweiterungshub CPI-Adapter Lieferant (Sandkasten), Dashboard zur Optimierung des Warenbestands (Migration vom Legacy- zum Cloud-Umfeld).</p>
+      <a href="https://github.com/ValentinaTech/SAP-Extensibility-Hub-CPI-Adapter-Supplier/pull/3">
+        <img src="https://img.shields.io/badge/OPEN_PROJECT-7C3AED?style=for-the-badge&logo=github-actions&logoColor=white" alt="Open sandbox" /></a>
+    </td>
+    <td align="center" width="33%">
+      <h2>💎 Crash Recovery <br> Write‐Ahead Logging</h2>
+      <p>Write-Ahead Log Crash Recovery, Durability and Atomicity Overview. <br><br><br></p>
+      <a href="https://github.com/Logic-HQ/write-ahead-logging/wiki/Write%E2%80%90Ahead-Logging">
+        <img src="https://img.shields.io/badge/OPEN_PROJECT-2563EB?style=for-the-badge&logo=github-actions&logoColor=white" alt="Open sandbox" />
+      </a>
+    </td>
+  </tr>
 </table>
+
+
+
 
 
