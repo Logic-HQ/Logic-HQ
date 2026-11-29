@@ -1,18 +1,12 @@
 <div align="center">
-  <h3>Business automation ·  Product analytics  · Full-stack Developer · Data-engineer · AI-Ops</h3>
+  <h3>Business & Product analytics · Expert reviews · Data-engineering · AI-Ops</h3>
 </div>
 
 <br>
 
-<div align="center">
-  <h2>✨  MY INSIGHTS  ✨</h2>
-</div>
-<!-- # ✨ My Insights ✨ -->
-
-<br>
 
 <details>
-<summary>If you are browsing my repos</summary>
+<summary>About contributions</summary>
 
 ### Here is my sweet spot — the intersection of technical exploration and practical implementation. 
 
@@ -23,10 +17,22 @@
 *  Every single repository here is an open invitation for discussion. If you are looking at the same topic or tracking an exciting blueprint, let's build it together. Drop an issue on any topic that catches your eye, and let's start talking.
 
 
+If you’re interested in learning about me, here is my <a href="https://logic-hq.github.io/en/profile-sergio">Sergio profile page</a>  (not CV).
 
 </details>
 
 <br>
+
+
+<div align="center">
+  <h2>✨  MY INSIGHTS  ✨</h2>
+</div>
+<!-- # ✨ My Insights ✨ -->
+
+<br>
+<br>
+
+
 
 [![](https://github.com/Logic-HQ/logic-hq.github.io/blob/main/public/static/img/octoTriage_site.png)](https://ai-agentic-applications.github.io/octoTriage/)
 
@@ -34,6 +40,13 @@
   <p>Our goal is to create a system that feels less like static 
     <br>data and more like a dynamic workspace,  deeply woven 
     <br>into the GitHub workflow for cross-repo task management. </p>
+  <img alt="GitHub Copilot" src="https://img.shields.io/badge/GitHub%20Copilot-000?logo=githubcopilot&amp;logoColor=fff">
+  <img alt="github actions" src="https://img.shields.io/badge/-Github_Actions-2088FF?style=flat-square&amp;logo=github-actions&amp;logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&amp;logo=typescript&amp;logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/-React-45b8d8?style=flat-square&amp;logo=react&amp;logoColor=white">
+  <img alt="pnpm" src="https://img.shields.io/badge/npm-CB3837?logo=pnpm&amp;logoColor=fff">
+  <img alt="pnpm" src="https://img.shields.io/badge/pnpm-F69220?logo=pnpm&amp;logoColor=fff">
+  <img alt="git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white">
 </div>
 
 --- 
@@ -42,9 +55,30 @@
 <div align="right">
   <p>Sentinel-stream processing and data pipeline 
  <br>for statistical process control (SPC) 
- <br>and continuous anomaly detection.</p>
+ <br>and continuous anomaly detection.
+ <br>It allows to solve complex streaming edge cases.
+  </p>
+ 
+
+  <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white">
+  <img alt="Pytest" src="https://img.shields.io/badge/Pytest-fff?logo=pytest&amp;logoColor=000">
+  <img alt="ETL" src="https://custom-icon-badges.demolab.com/badge/ETL-9370DB?logo=etl-logo&amp;logoColor=fff">
+  <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&amp;logoColor=fff">
+  <img alt="Apache Airflow" src="https://img.shields.io/badge/Apache%20Airflow-017CEE?logo=apacheairflow&amp;logoColor=fff">
+  <img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&amp;logoColor=white">
+  <img alt="Grafana" src="https://img.shields.io/badge/Grafana-F46800?logo=grafana&amp;logoColor=white">
 </div>
 
+<div align="right">
+  
+<details>
+<summary>example preview</summary>
+
+![streaming-windows](https://github.com/Logic-HQ/sentinel-stream-spc/blob/main/docs/img/streaming-windows.gif)
+
+
+</details>
+</div>
 
 <table style="width: 100%; border-collapse: collapse; border: 0 !important; border-style: hidden !important; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
   <tbody>
@@ -95,4 +129,4 @@
   </tbody>
 </table>
 
-If you’re interested in learning about me, here is my <a href="https://logic-hq.github.io/en/profile-sergio">Sergio profile page</a>  (not CV).
+
