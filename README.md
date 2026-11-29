@@ -30,9 +30,16 @@
 
 [![](https://github.com/ValentinaTech/ValentinaTech/raw/main/imgs/octoTriage_site.png)](https://ai-agentic-applications.github.io/octoTriage/)
 
---- 
-[![anomaly-detection](https://github.com/Logic-HQ/logic-hq.github.io/blob/main/public/static/img/anomaly-detection-pre.png)](https://logic-hq.github.io/statistical-process-control-and-anomaly-detection.html?vscode-livepreview=true)
 
+
+--- 
+[![anomaly-detection](https://github.com/Logic-HQ/logic-hq.github.io/blob/main/public/static/img/stream-processing.png)](https://logic-hq.github.io/statistical-process-control-and-anomaly-detection.html?vscode-livepreview=true)
+
+<div align="right">
+  <p>Sentinel-stream processing and data pipeline 
+ <br>for statistical process control (SPC) 
+ <br>and continuous anomaly detection.</p>
+</div>
 
 
 <table style="width: 100%; border-collapse: collapse; border: 0 !important; border-style: hidden !important; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
