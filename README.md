@@ -28,9 +28,13 @@
 
 <br>
 
-[![](https://github.com/ValentinaTech/ValentinaTech/raw/main/imgs/octoTriage_site.png)](https://ai-agentic-applications.github.io/octoTriage/)
+[![](https://github.com/Logic-HQ/logic-hq.github.io/blob/main/public/static/img/octoTriage_site.png)](https://ai-agentic-applications.github.io/octoTriage/)
 
-
+<div align="right">
+  <p>Our goal is to create a system that feels less like static 
+    <br>data and more like a dynamic workspace,  deeply woven 
+    <br>into the GitHub workflow for cross-repo task management. </p>
+</div>
 
 --- 
 [![anomaly-detection](https://github.com/Logic-HQ/logic-hq.github.io/blob/main/public/static/img/stream-processing.png)](https://logic-hq.github.io/statistical-process-control-and-anomaly-detection.html?vscode-livepreview=true)
