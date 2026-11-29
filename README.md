@@ -1,15 +1,32 @@
-Here is my sweet spot — the intersection of technical exploration and practical implementation. 
+<div align="center">
+  <h3>Business automation ·  Product analytics  · Full-stack Developer · Data-engineer · AI-Ops</h3>
+</div>
 
-If you are browsing my profile, you will quickly notice a lot of repositories look like works-in-progress. There is a reason for that. 
+<br>
 
-If a repository has no release tag, it is an active R&D experiment or an initial-phase concept. I build to explore, break things, and find out what works. 
+<div align="center">
+  <h2>✨  MY INSIGHTS  ✨</h2>
+</div>
+<!-- # ✨ My Insights ✨ -->
 
-Every single repository here is an open invitation for discussion. If you are looking at the same topic or tracking an exciting blueprint, let's build it together. Drop an issue on any topic that catches your eye, and let's start talking.
+<br>
 
-If you’re interested in learning about me, here is my [Sergi profile page](https://logic-hq.github.io/en/profile-sergio) (not CV).
+<details>
+<summary>If you are browsing my repos</summary>
+
+### Here is my sweet spot — the intersection of technical exploration and practical implementation. 
+
+* If you are browsing my profile, you will quickly notice a lot of repositories look like works-in-progress. There is a reason for that. 
+
+*  If a repository has no release tag, it is an active R&D experiment or an initial-phase concept. I build to explore, break things, and find out what works. 
+
+*  Every single repository here is an open invitation for discussion. If you are looking at the same topic or tracking an exciting blueprint, let's build it together. Drop an issue on any topic that catches your eye, and let's start talking.
 
 
-# My recent Insights & Repos ✨
+
+</details>
+
+<br>
 
 [![](https://github.com/ValentinaTech/ValentinaTech/raw/main/imgs/octoTriage_site.png)](https://ai-agentic-applications.github.io/octoTriage/)
 
@@ -67,5 +84,4 @@ If you’re interested in learning about me, here is my [Sergi profile page](htt
   </tbody>
 </table>
 
-
-
+If you’re interested in learning about me, here is my <a href="https://logic-hq.github.io/en/profile-sergio">Sergio profile page</a>  (not CV).
