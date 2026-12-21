@@ -52,6 +52,28 @@ If you’re interested in learning about me, here is my <a href="https://logic-h
 
 --- 
 
+[![ollaVox app](https://github.com/AI-Agentic-Applications/AI-Agentic-Applications.github.io/blob/main/media/ollavox/ollavox_app.jpeg)](https://github.com/AI-Agentic-Applications/ollaVox)
+
+
+<div align="left">
+  <p>Lightweight, single-page local LLM web client with voice</p>
+ 
+  <img alt="HTML" src="https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white">
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000">
+  <img alt="JSON" src="https://img.shields.io/badge/JSON-000?logo=json&logoColor=fff">
+</div>
+
+<details>
+<summary>preview</summary>
+
+[![GUI-windows](https://github.com/AI-Agentic-Applications/ollaVox/raw/main/docs/img/ollavox-app-in-action.gif)](https://github.com/AI-Agentic-Applications/ollaVox)
+
+
+</details>
+
+--- 
+
 [![anomaly-detection](https://github.com/Logic-HQ/logic-hq.github.io/blob/main/public/static/img/stream-processing.png)](https://logic-hq.github.io/statistical-process-control-and-anomaly-detection.html?vscode-livepreview=true)
 
 <div align="right">
