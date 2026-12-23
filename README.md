@@ -74,7 +74,7 @@ If you’re interested in learning about me, here is my <a href="https://logic-h
 
 --- 
 
-[![anomaly-detection](https://github.com/Logic-HQ/logic-hq.github.io/blob/main/public/static/img/stream-processing.png)](https://logic-hq.github.io/statistical-process-control-and-anomaly-detection.html?vscode-livepreview=true)
+[![anomaly-detection](https://github.com/Logic-HQ/logic-hq.github.io/blob/main/public/static/img/stream-processing.png)](https://logic-hq.github.io/statistical-process-control-and-anomaly-detection)
 
 <div align="right">
   <p>Sentinel-stream processing and data pipeline 
