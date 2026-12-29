@@ -25,7 +25,7 @@ If you’re interested in learning about me, here is my <a href="https://logic-h
 
 
 <div align="center">
-  <h2>✨  MY INSIGHTS  ✨</h2>
+  <h2>✨  MY CONTRIBUTIONS  ✨</h2>
 </div>
 <!-- # ✨ My Insights ✨ -->
 
