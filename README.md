@@ -6,7 +6,7 @@
 
 
 <details>
-<summary>About contributions</summary>
+<summary>About my contributions</summary>
 
 ### Here is my sweet spot — the intersection of technical exploration and practical implementation. 
 
@@ -25,12 +25,13 @@ If you’re interested in learning about me, here is my <a href="https://logic-h
 
 
 <div align="center">
-  <h2>✨  MY CONTRIBUTIONS  ✨</h2>
+  <h2>✨  CONTRIBUTIONS  ✨</h2>
+<br>
+</br>
 </div>
 <!-- # ✨ My Insights ✨ -->
 
-<br>
-<br>
+
 
 
 
