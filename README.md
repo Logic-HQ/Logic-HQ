@@ -56,6 +56,7 @@ If you’re interested in learning about me, here is my <a href="https://logic-h
 
 
 <div align="left">
+  
   <p>Lightweight, single-page local LLM web client with voice</p>
  
   <img alt="HTML" src="https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white">
@@ -64,13 +65,18 @@ If you’re interested in learning about me, here is my <a href="https://logic-h
   <img alt="JSON" src="https://img.shields.io/badge/JSON-000?logo=json&logoColor=fff">
 </div>
 
+<div align="right">
+  
 <details>
+  
 <summary>preview</summary>
 
 [![GUI-windows](https://github.com/AI-Agentic-Applications/ollaVox/raw/main/docs/img/ollavox-app-in-action.gif)](https://github.com/AI-Agentic-Applications/ollaVox)
 
 
 </details>
+
+</div>
 
 --- 
 
